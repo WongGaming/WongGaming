@@ -1,11 +1,11 @@
-## Welcome to my Github Page! 👋
-- I'm currently a student, learning to program in C# and trying to work with monogame.
-- I'm a freelance composer, please hit me up on discord! - @wong_gaming
-- I'm looking to collaborate on FL Studio, to try and broaden my view on composition.
-- I'm looking for help with machine learning and deep learning, as my project that I am doing for school requires this.
-- I'm a new learner in Python and C. 
+## Welcome to my **EVIL** Github Page! 👹👹
+- I'm currently an evil major in CS (Computer Science 😈).
+- My evil interests include Machine Learning and Deep Learning... 👹 
+- I'm a new learner in Python, Kotlin, HTML, CSS, Ktor, Javascript and the list evily continues... 👹
+- My best evil (😈😈) languages include C#, C, SQL.
 
-## Thank you for reading this! Have a wonderful day! ✨✨
+## Thank you for reading this! Have an evil day! 😈😈👹👹
+
 <!--
 **WongGaming/WongGaming** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
